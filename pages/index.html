@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="uz">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Course Listing — Replica</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <div class="topbar">
+      <div class="container">
+        <div class="logo">
+          <div class="mark">M</div>
+          <div class="brand">MyCourse.io</div>
+        </div>
+        <div class="search">
+          <input
+            id="globalSearch"
+            placeholder="Search courses or UI Design..."
+          />
+        </div>
+        <div class="top-actions">
+          <button class="select">Become Instructor</button>
+          <div class="avatar"></div>
+        </div>
+      </div>
+    </div>
+
+    <main class="page">
+      <aside class="filter">
+        <div class="filter-head">
+          <h4>Filter</h4>
+          <div class="clear" id="clearFilters">Clear</div>
+        </div>
+
+        <div class="section">
+          <div class="section-head">
+            <strong>Rating</strong><span class="results">4.5 & up (5.4k)</span>
+          </div>
+          <div class="checkbox-list">
+            <label class="chip"
+              ><input type="checkbox" class="filter-rating" value="4" /> 4 ★ &
+              up</label
+            >
+            <label class="chip"
+              ><input type="checkbox" class="filter-rating" value="3" /> 3 ★ &
+              up</label
+            >
+            <label class="chip"
+              ><input type="checkbox" class="filter-rating" value="2" /> 2 ★ &
+              up</label
+            >
+          </div>
+        </div>
+
+        <div class="section">
+          <strong>Video Duration</strong>
+          <div class="checkbox-list">
+            <label class="chip"
+              ><input type="checkbox" class="filter-duration" value="0-2" /> 0-2
+              hours</label
+            >
+            <label class="chip"
+              ><input type="checkbox" class="filter-duration" value="2-6" /> 2-6
+              hours</label
+            >
+            <label class="chip"
+              ><input type="checkbox" class="filter-duration" value="6+" /> 6+
+              hours</label
+            >
+          </div>
+        </div>
+
+        <div class="section">
+          <strong>Categories</strong>
+          <div class="checkbox-list">
+            <label class="chip"
+              ><input type="checkbox" class="filter-cat" value="design" />
+              Design</label
+            >
+            <label class="chip"
+              ><input type="checkbox" class="filter-cat" value="programming" />
+              Programming</label
+            >
+            <label class="chip"
+              ><input type="checkbox" class="filter-cat" value="business" />
+              Business</label
+            >
+            <label class="chip"
+              ><input type="checkbox" class="filter-cat" value="mobile" />
+              Mobile</label
+            >
+          </div>
+        </div>
+
+        <div class="section">
+          <strong>Level</strong>
+          <div class="checkbox-list">
+            <label class="chip"
+              ><input type="checkbox" class="filter-level" value="beginner" />
+              Beginner</label
+            >
+            <label class="chip"
+              ><input
+                type="checkbox"
+                class="filter-level"
+                value="intermediate"
+              />
+              Intermediate</label
+            >
+            <label class="chip"
+              ><input type="checkbox" class="filter-level" value="advanced" />
+              Advanced</label
+            >
+          </div>
+        </div>
+      </aside>
+
+      <section>
+        <div class="tools">
+          <div class="left">
+            <span class="heading"
+              >Showing <span id="count">12</span> results of
+              <strong>UI Design</strong></span
+            >
+          </div>
+          <div class="right">
+            <select id="sort" class="select">
+              <option value="popular">Most Popular</option>
+              <option value="new">Newest</option>
+              <option value="price-low">Price: Low to High</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="grid" id="grid"></div>
+
+        <div class="pagination" id="pagination">
+          <button class="page-btn">‹</button>
+          <button class="page-btn">1</button>
+          <button class="page-btn">2</button>
+          <button class="page-btn">3</button>
+          <button class="page-btn">›</button>
+        </div>
+      </section>
+    </main>
+
+    <script src="../js/app.js"></script>
+  </body>
+</html>
